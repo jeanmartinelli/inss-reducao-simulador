@@ -1,0 +1,17 @@
+{
+  "watch": ["src"],
+  "ext": "js,json",
+  "ignore": ["node_modules", ".git", ".env"],
+  "execMap": {
+    "js": "node --trace-warnings --experimental-modules"
+  },
+  "legacyWatch": true,
+  "signal": "SIGINT",
+  "events": {
+    "restart": "echo 🔁 Reiniciando servidor...",
+    "crash": "echo 💥 Erro detectado. Corrija e salve para reiniciar!"
+  },
+  "env": {
+    "NODE_ENV": "development"
+  }
+}
